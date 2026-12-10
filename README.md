@@ -1,190 +1,80 @@
-<h1 align="center">Hi, I'm Hiral Kumar 👨‍🚀</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Aeshvarya Awasthi. AI engineer, IIT Jodhpur. I build systems that ship. 2nd of 1,460 at a national hackathon, 7 PRs merged upstream, 33.5K on YouTube.">
+</picture>
 
-<p align="center">
-  <b>Engineering ideas. Training models. Building systems.</b><br>
-  AI/ML explorer • Cloud workflow builder • Python/Java learner • Space-tech enthusiast
-</p>
+<br><br>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8BE9FD&center=true&vCenter=true&width=700&lines=Building+ML+fundamentals+with+AWS+Cloud+Club;Turning+data+into+intelligent+systems;Learning+by+shipping+projects;Thinking+like+an+engineer+from+first+principles" alt="Typing SVG" />
-</p>
-
----
-
-<h2>⚡ Personal Operating System</h2>
-
-<table>
-  <tr>
-    <td><b>🧠 Mindset</b></td>
-    <td>First principles · Build · Test · Iterate</td>
-  </tr>
-  <tr>
-    <td><b>🛰️ Current Orbit</b></td>
-    <td>AI/ML · AWS · Data pipelines · Intelligent systems</td>
-  </tr>
-  <tr>
-    <td><b>🔧 Engineering Mode</b></td>
-    <td>Learning fast, shipping projects, solving real problems</td>
-  </tr>
-  <tr>
-    <td><b>🌌 Long-term Mission</b></td>
-    <td>Build technology that feels impossible until it works</td>
-  </tr>
-</table>
+Second-year at IIT Jodhpur, engineering intern at Kaya AI, co-founder of Mender.
+I like problems where the answer has to be right, not just plausible.
 
 <br>
 
-<h2>🧪 Fun Fact</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
+  <img src="assets/record-light.svg" width="100%" alt="Record. 01: 2nd of 1,460, Kaya AI IIT India Hackathon. 02: Engineering intern, Kaya AI. 03: 7 PRs merged upstream. 04: Co-founder, Mender. 05: Backend lead, PulseBoard. 06: 33.5K subscribers, Zack Vlogs. 07: B.Tech Chemical Engineering, IIT Jodhpur.">
+</picture>
 
-<p>
-I prepare for exams with Pomodoro, sketch anime between study sessions,
-and think about the cosmos a little too often.
-</p>
+<br><br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
+  <img src="assets/signal-light.svg" width="100%" alt="Signal: my GitHub contributions over the last 12 months, as a dot grid.">
+</picture>
 
-<h2 align="center">🧰 TECH STACK</h2>
+<br><br>
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,java,c,html,css,js,ts,tensorflow,git,github,vscode,aws&perline=6"
-    alt="Python, Java, C, HTML, CSS, JavaScript, TypeScript, TensorFlow, Git, GitHub, VS Code, and AWS"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
+  <img src="assets/oss-light.svg" width="100%" alt="Open source">
+</picture>
 
-<p align="center">
-  <sub>Tools are instruments. Engineering judgment is the real stack.</sub>
-</p>
+**Docling** &nbsp;<sub>IBM Research · 70k ★</sub><br>
+[#4721](https://github.com/docling-project/docling/pull/4721) nested AsciiDoc lists &nbsp;·&nbsp; [#4822](https://github.com/docling-project/docling/pull/4822) mixed bullet markers &nbsp;·&nbsp; [#4824](https://github.com/docling-project/docling/pull/4824) bold, italic, monospace
 
----
+**PyBaMM** &nbsp;<sub>battery modelling · GSoC org</sub><br>
+[#5923](https://github.com/pybamm-team/PyBaMM/pull/5923) step-time validation &nbsp;·&nbsp; [#5971](https://github.com/pybamm-team/PyBaMM/pull/5971) clearer step errors &nbsp;·&nbsp; [#6033](https://github.com/pybamm-team/PyBaMM/pull/6033) ignored voltage terminations
 
-<h2 align="center">🌐 CONNECT</h2>
+**Mesa** &nbsp;<sub>agent-based modelling</sub><br>
+[#3959](https://github.com/mesa/mesa/pull/3959) even-r layout for hex grids
 
-<p align="center">
-  <a href="https://instagram.com/hiral.kumar7">
-    <img src="https://cdn.simpleicons.org/instagram/E1306C" width="34" height="34" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/hiral-kumar/">
-    <img
-  src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg"
-  width="34"
-  height="34"
-  alt="LinkedIn"
-/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/KumarHiral">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="34" height="34" alt="X" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/channel/UCJ95OTh6Y12ReRpXGrqdDBQ">
-    <img src="https://cdn.simpleicons.org/youtube/FF0000" width="38" height="34" alt="YouTube" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:hiral.kumar2006@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="34" height="34" alt="Email" />
-  </a>
-</p>
-
----
-
-<h2 align="center">⚙️ SYSTEM STATUS</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%2FML-FFB86C?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/BASE-DELHI%2C%20INDIA-9B8AFB?style=for-the-badge&labelColor=0D1117" />
-</p>
-
-<p align="center">
-  <i>Learning deeply. Building intelligently. Shipping consistently.</i>
-</p>
-
----
-
-<h2 align="center">⚙️ ENGINEERING CONSOLE</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%2FML-FFB86C?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/BUILDING-AWS%20WORKFLOWS-9B8AFB?style=for-the-badge&labelColor=0D1117" />
-</p>
+**Prowler** &nbsp;<sub>in review</sub><br>
+[#12586](https://github.com/prowler-cloud/prowler/pull/12586) · [#12587](https://github.com/prowler-cloud/prowler/pull/12587) two SageMaker security checks
 
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="220">
-      <b>🧠 CORE SYSTEM</b><br><br>
-      Python for ML<br>
-      DSA in Java<br>
-      Git & GitHub
-    </td>
-    <td align="center" width="220">
-      <b>🛰️ CURRENT ORBIT</b><br><br>
-      AWS AI/ML<br>
-      Data pipelines<br>
-      Model logic
-    </td>
-    <td align="center" width="220">
-      <b>🔭 LONG-TERM MISSION</b><br><br>
-      Intelligent systems<br>
-      Real-world impact<br>
-      Continuous learning
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" width="100%" alt="Work">
+</picture>
+
+**Foreman** &nbsp;<sub>FastAPI · Neo4j · LangGraph · React</sub><br>
+A material is late. Which activities slip, does handover survive, and what is the cheapest fix? Answered with 3,000 Monte Carlo runs, not an LLM guess. Took 2nd of 1,460.
+
+**[Loadbearing](https://github.com/varunikarai/loadbearing)** &nbsp;<sub>Nebius · NVIDIA Nemotron</sub><br>
+Finds which inputs a pipeline actually depends on by forking it over mutated inputs. Built with [@varunikarai](https://github.com/varunikarai). [Live ↗](https://loadbearing-demo.vercel.app)
+
+**[Countersign](https://github.com/Aeshvarya/countersign)** &nbsp;<sub>agentic payments</sub><br>
+A merchant checkout that countersigns a verified agent and the shopper's approved terms before any money moves.
+
+**[PulseBoard](https://github.com/Aeshvarya/PulseBoard)** &nbsp;<sub>Express · MongoDB · Gemini · Expo</sub><br>
+Reads college email, extracts the events, notifies students. I led the backend for a team of six.
+
+**[TourThat](https://github.com/Aeshvarya/tourthat)** &nbsp;<sub>Three.js · COLMAP · Gaussian splatting</sub><br>
+A phone video of a house becomes a 3D walkthrough in the browser.
 
 <br>
 
-<p align="center">
-  <i>“Understand the system behind the solution.”</i>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/links-dark.svg">
+  <img src="assets/links-light.svg" width="100%" alt="Elsewhere">
+</picture>
 
----
+[Portfolio](https://portfolio-ruddy-eight-43.vercel.app) &nbsp;↗ &emsp; [LinkedIn](https://www.linkedin.com/in/aeshvarya-awasthi/) &nbsp;↗ &emsp; [YouTube](https://www.youtube.com/@zackvlogs24) &nbsp;↗ &emsp; [Email](mailto:aeshvarya310305@gmail.com) &nbsp;↗
 
-<h2 align="center">🌌 BUILD LOG</h2>
+<br>
 
-<p align="center">
-  <b>Currently learning:</b><br>
-  NumPy · Pandas · Scikit-learn · DSA · AWS AI/ML Services
-</p>
-
-<p align="center">
-  <b>Currently exploring:</b><br>
-  Predictive maintenance · Digital twins · LLMs · RAG · Cloud deployment
-</p>
-
----
-
-<h2 align="center">📡 TRANSMISSION</h2>
-
-<p align="center">
-  Building quietly.<br>
-  Learning aggressively.<br>
-  Shipping intelligently.
-</p>
-
----
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,45:111827,100:32145F&height=8&section=footer"
-    alt=""
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1800&color=8BE9FD&center=true&vCenter=true&width=720&lines=SIGNAL+LOCKED;ORBIT+STABLE;MODEL+TRAINING+IN+PROGRESS;KEEP+LOOKING+UP"
-    alt="Signal status"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:32145F,35:111827,70:050816,100:000000&height=120&section=footer"
-    alt="Deep-space footer"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Outputs over consumption. Systems that ship. Built in India.">
+</picture>
