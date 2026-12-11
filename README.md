@@ -75,6 +75,7 @@ Door lock with two modes (RFID or PIN, or both together), auto-relock, and a loc
 
 ## 🚀 Currently
 
+- IoT Intern @uniprop.ai
 - Building VEGAPilot for NIDAR 2026
 - Running AI/ML workshops and sessions at the Programming Club and AWS Cloud Club
 - Learning more about embedded systems and ML pipelines
