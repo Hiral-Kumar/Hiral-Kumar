@@ -90,8 +90,8 @@ Door lock with two modes (RFID or PIN, or both together), auto-relock, and a loc
 <img src="https://iconic-api.onrender.com/dark/html" width="64px" />
 <img src="https://iconic-api.onrender.com/dark/aws" width="64px" />
 <img src="https://iconic-api.onrender.com/dark/c" width="64px" />
-<img src="https://iconic-api.onrender.com/dark/arduino" width="64px" />
-<img src="https://iconic-api.onrender.com/dark/sql" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/c++" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/mysql" width="64px" />
 <div>
 </p>
 
