@@ -82,15 +82,17 @@ Door lock with two modes (RFID or PIN, or both together), auto-relock, and a loc
 ## 🧰 Skills
 
 <p>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML/CSS-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+## HTML
+
+<!-- Use div tag for good format and it will show them in one line, without div tag it will be displayed on multiple lines -->
+<div style="display: flex; gap: 2px; align-items: center;">
+<img src="https://iconic-api.onrender.com/dark/python" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/html" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/aws" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/c" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/arduino" width="64px" />
+<img src="https://iconic-api.onrender.com/dark/sql" width="64px" />
+<div>
 </p>
 
 **Certifications:** AWS AI Practitioner Challenge (Udacity), GitHub Foundations (Microsoft), HP LIFE Cyber Security, Introduction to AI Engineering (Scrimba)
