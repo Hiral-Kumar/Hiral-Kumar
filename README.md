@@ -1,80 +1,64 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Aeshvarya Awasthi. AI engineer, IIT Jodhpur. I build systems that ship. 2nd of 1,460 at a national hackathon, 7 PRs merged upstream, 33.5K on YouTube.">
-</picture>
-
-<br><br>
-
-Second-year at IIT Jodhpur, engineering intern at Kaya AI, co-founder of Mender.
-I like problems where the answer has to be right, not just plausible.
-
+# Hiral Kumar
+ 
+First-year B.Tech CSE student at Gautam Buddha University, Greater Noida (2025–2029). Based in South Delhi.
+I like building things that mix AI/ML with hardware, and I'm still figuring a lot of it out as I go.
+ 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-  <img src="assets/record-light.svg" width="100%" alt="Record. 01: 2nd of 1,460, Kaya AI IIT India Hackathon. 02: Engineering intern, Kaya AI. 03: 7 PRs merged upstream. 04: Co-founder, Mender. 05: Backend lead, PulseBoard. 06: 33.5K subscribers, Zack Vlogs. 07: B.Tech Chemical Engineering, IIT Jodhpur.">
-</picture>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
-  <img src="assets/signal-light.svg" width="100%" alt="Signal: my GitHub contributions over the last 12 months, as a dot grid.">
-</picture>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="Open source">
-</picture>
-
-**Docling** &nbsp;<sub>IBM Research · 70k ★</sub><br>
-[#4721](https://github.com/docling-project/docling/pull/4721) nested AsciiDoc lists &nbsp;·&nbsp; [#4822](https://github.com/docling-project/docling/pull/4822) mixed bullet markers &nbsp;·&nbsp; [#4824](https://github.com/docling-project/docling/pull/4824) bold, italic, monospace
-
-**PyBaMM** &nbsp;<sub>battery modelling · GSoC org</sub><br>
-[#5923](https://github.com/pybamm-team/PyBaMM/pull/5923) step-time validation &nbsp;·&nbsp; [#5971](https://github.com/pybamm-team/PyBaMM/pull/5971) clearer step errors &nbsp;·&nbsp; [#6033](https://github.com/pybamm-team/PyBaMM/pull/6033) ignored voltage terminations
-
-**Mesa** &nbsp;<sub>agent-based modelling</sub><br>
-[#3959](https://github.com/mesa/mesa/pull/3959) even-r layout for hex grids
-
-**Prowler** &nbsp;<sub>in review</sub><br>
-[#12586](https://github.com/prowler-cloud/prowler/pull/12586) · [#12587](https://github.com/prowler-cloud/prowler/pull/12587) two SageMaker security checks
-
+ 
+## Record
+ 
+- AI/ML Team Lead, Programming Club (SOICT), GBU
+- AI/ML Core Team Member, AWS Cloud Club GBU
+- Former Campus Partner, Perplexity AI
+- NIDAR 2026: shortlisted in the top 100 teams, received two Aries V3 boards
+- SIH 2026: cleared the internal round
+- ISRO BAH 2026 participant
+- Social Summer of Code 2025: contributor / mentee
+ 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img src="assets/work-light.svg" width="100%" alt="Work">
-</picture>
-
-**Foreman** &nbsp;<sub>FastAPI · Neo4j · LangGraph · React</sub><br>
-A material is late. Which activities slip, does handover survive, and what is the cheapest fix? Answered with 3,000 Monte Carlo runs, not an LLM guess. Took 2nd of 1,460.
-
-**[Loadbearing](https://github.com/varunikarai/loadbearing)** &nbsp;<sub>Nebius · NVIDIA Nemotron</sub><br>
-Finds which inputs a pipeline actually depends on by forking it over mutated inputs. Built with [@varunikarai](https://github.com/varunikarai). [Live ↗](https://loadbearing-demo.vercel.app)
-
-**[Countersign](https://github.com/Aeshvarya/countersign)** &nbsp;<sub>agentic payments</sub><br>
-A merchant checkout that countersigns a verified agent and the shopper's approved terms before any money moves.
-
-**[PulseBoard](https://github.com/Aeshvarya/PulseBoard)** &nbsp;<sub>Express · MongoDB · Gemini · Expo</sub><br>
-Reads college email, extracts the events, notifies students. I led the backend for a team of six.
-
-**[TourThat](https://github.com/Aeshvarya/tourthat)** &nbsp;<sub>Three.js · COLMAP · Gaussian splatting</sub><br>
-A phone video of a house becomes a 3D walkthrough in the browser.
-
+ 
+## Projects
+ 
+**PC-NDT: Physics-Constrained Neural Digital Twin** <sub>PyTorch · GNN · Neural ODE · PyTest</sub><br>
+Predicts CNC bearing failure hours ahead. Combines a learned sensor graph (AGCRN) with a Neural ODE and three physical laws (Archard wear, Paris fatigue, Fourier heat). RUL error came down 42% (0.2858 RMSE) on held-out NASA IMS tests. Backed by 30 PyTest checks.
+ 
+**VEGAPilot: Multirotor Drone Autopilot (NIDAR 2026)** <sub>Embedded C++ · RISC-V · PID</sub><br>
+Writing a flight controller from scratch on the C-DAC VEGA ARIES v3.0. IMU sensor fusion (Madgwick / Mahony / Kalman), cascaded PID, and drivers for I2C, SPI, UART and PWM. Still in progress.
+ 
+**AeroTwinX: UAV Engine Digital Twin (SIH 2026)** <sub>FastAPI · SHAP · WebSockets · React · Three.js</sub><br>
+Real-time digital twin of a 4-cylinder aero piston engine. Simulates 8 fault modes, forecasts health / RUL, and shows SHAP attribution on a live 3D dashboard.
+ 
+**PulsarX: Exoplanet Detection Pipeline (ISRO BAH 2026)** <sub>PyTorch · Astropy · Lightkurve · MCMC</sub><br>
+7-stage pipeline to find shallow transits in noisy NASA TESS light curves. A VAE denoiser plus Transit Least Squares raised Pi Mensae detection confidence from 7.4 to 17.2 SDE. Includes uncertainty estimates and automated PDF vetting reports.
+ 
+**GrievEase Bot** <sub>FastAPI · SQLAlchemy · Scikit-learn · Docker</sub><br>
+Student grievance assistant that files tickets, tracks status and sends email alerts. Rule-first dialogue with a Claude API fallback, and harassment reports are escalated to a human straight away. 91 automated tests.
+ 
+**GuardianX: Offline-First Women Safety App** <sub>Flutter · Firebase · BLE</sub><br>
+Built in 24 hours at IgnitionHack 2.0. Shake-to-SOS, BLE distress alerts that work without internet, live location sent to trusted contacts, a siren, and one-tap 112 dialing.
+ 
+**TriSecure: Smart Door Lock** <sub>Arduino UNO · RFID · Embedded C/C++</sub><br>
+Door lock with two modes (RFID or PIN, or both together), auto-relock, and a lockout after 3 wrong attempts.
+ 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/links-dark.svg">
-  <img src="assets/links-light.svg" width="100%" alt="Elsewhere">
-</picture>
-
-[Portfolio](https://portfolio-ruddy-eight-43.vercel.app) &nbsp;↗ &emsp; [LinkedIn](https://www.linkedin.com/in/aeshvarya-awasthi/) &nbsp;↗ &emsp; [YouTube](https://www.youtube.com/@zackvlogs24) &nbsp;↗ &emsp; [Email](mailto:aeshvarya310305@gmail.com) &nbsp;↗
-
+ 
+## Currently
+ 
+- Building VEGAPilot for NIDAR 2026
+- Running AI/ML workshops and sessions at the Programming Club and AWS Cloud Club
+- Learning more about embedded systems and ML pipelines
+ 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="Outputs over consumption. Systems that ship. Built in India.">
-</picture>
+ 
+## Skills
+ 
+**Languages:** C/C++, Python, HTML/CSS, SQL (MySQL)<br>
+**Tools:** Git / GitHub, AWS<br>
+**Certifications:** AWS AI Practitioner Challenge (Udacity), GitHub Foundations (Microsoft), HP LIFE Cyber Security, Introduction to AI Engineering (Scrimba)
+ 
+<br>
+ 
+## Elsewhere
+ 
+[GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/) · [Email](mailto:hiral.kumar2006@gmail.com)
+ 
