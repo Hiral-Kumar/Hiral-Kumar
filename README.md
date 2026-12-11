@@ -99,4 +99,4 @@ Door lock with two modes (RFID or PIN, or both together), auto-relock, and a loc
 
 ## 📡 Elsewhere
 
-[GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/) · [Email](mailto:hiral.kumar2006@gmail.com)
+[GitHub](https://github.com/Hiral-Kumar) · [LinkedIn](https://www.linkedin.com/in/hiral-kumar) · [Email](mailto:hiral.kumar2006@gmail.com)
