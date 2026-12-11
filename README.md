@@ -83,7 +83,7 @@ Door lock with two modes (RFID or PIN, or both together), auto-relock, and a loc
 ## 🧰 Skills
 
 <p>
-## HTML
+
 
 <!-- Use div tag for good format and it will show them in one line, without div tag it will be displayed on multiple lines -->
 <div style="display: flex; gap: 2px; align-items: center;">
